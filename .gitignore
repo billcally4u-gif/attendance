@@ -1,0 +1,26 @@
+# 의존성
+node_modules/
+client/node_modules/
+
+# 환경 변수
+.env
+
+# 데이터베이스 (런타임 생성)
+attendance.db
+attendance.db-wal
+attendance.db-shm
+*.db
+*.db-wal
+*.db-shm
+
+# 빌드 산출물
+client/dist/
+dist/
+
+# face-api.js 모델 (다운로드 스크립트로 생성)
+client/public/models/
+
+# 로그 / 캐시
+*.log
+npm-debug.log*
+.DS_Store
